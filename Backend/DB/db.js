@@ -6,7 +6,7 @@ dotenv.config({
 })
 
 
-const DBconnection =async ()=>{
+const DBconnection = async ()=>{
 // we can connect our DB using two ways, either using Promises or Async-Await
 
     // mongoose.connect(process.env.MONGO_URI).then(()=>{
